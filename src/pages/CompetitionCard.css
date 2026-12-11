@@ -1,0 +1,400 @@
+/* =========================================================
+   COMPETITION CARD
+   ========================================================= */
+
+.competition-card {
+  width: 100%;
+  min-width: 0;
+  min-height: 630px;
+
+  background: white;
+
+  border: 1px solid #dfe6f0;
+  border-radius: 22px;
+
+  padding: 28px;
+
+  box-sizing: border-box;
+
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.04);
+
+  display: flex;
+  flex-direction: column;
+
+  transition: all 0.25s ease;
+}
+
+.competition-card:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 15px 35px rgba(15, 23, 42, 0.09);
+
+  border-color: #cdd9eb;
+}
+
+
+/* =========================================================
+   TOP
+   ========================================================= */
+
+.competition-card-top {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 20px;
+}
+
+
+/* =========================================================
+   COMPETITION ICON
+   ========================================================= */
+
+.competition-icon {
+  width: 60px;
+  height: 60px;
+
+  border-radius: 15px;
+
+  background: #e9efff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 29px;
+
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   SAVE BUTTON
+   ========================================================= */
+
+.save-competition {
+  width: 52px;
+  height: 52px;
+
+  border-radius: 50%;
+
+  border: 1px solid #d6dfed;
+
+  background: white;
+
+  color: #16458f;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 27px;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.save-competition:hover {
+  border-color: #ff9aaa;
+
+  color: #e91e4d;
+
+  background: #fff7f9;
+}
+
+.save-competition.saved {
+  border-color: #ff9aaa;
+
+  background: #fff7f9;
+
+  color: #e91e4d;
+}
+
+
+/* =========================================================
+   TITLE
+   ========================================================= */
+
+.competition-card-title {
+  margin: 0 0 12px;
+
+  color: #103d7d;
+
+  font-size: 22px;
+
+  font-weight: 700;
+
+  text-align: center;
+
+  line-height: 1.3;
+}
+
+
+/* =========================================================
+   ORGANIZER
+   ========================================================= */
+
+.competition-organizer {
+  color: #58739d;
+
+  font-size: 16px;
+
+  font-weight: 700;
+
+  text-align: center;
+
+  margin-bottom: 20px;
+}
+
+
+/* =========================================================
+   LOCATION
+   ========================================================= */
+
+.competition-location {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 9px;
+
+  color: #647da3;
+
+  font-size: 15px;
+
+  margin-bottom: 22px;
+}
+
+.competition-location span:first-child {
+  font-size: 17px;
+}
+
+
+/* =========================================================
+   META
+   ========================================================= */
+
+.competition-meta {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  margin-bottom: 24px;
+}
+
+.competition-meta-item {
+  min-height: 48px;
+  min-width: 0;
+  padding: 8px 12px;
+  background: #f0f4fa;
+  border-radius: 10px;
+
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: #60738f;
+  font-size: 14px;
+
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.competition-meta-item span:last-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+
+
+.competition-meta-item:last-child {
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.competition-meta-item:last-child span:last-child {
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: normal;
+  line-height: 1.3;
+}
+/* =========================================================
+   PRIZE
+   ========================================================= */
+
+.competition-prize {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 9px;
+
+  margin-bottom: 25px;
+
+  color: #008f72;
+
+  font-size: 17px;
+}
+
+.competition-prize span {
+  font-size: 20px;
+}
+
+
+/* =========================================================
+   SKILLS
+   ========================================================= */
+
+.competition-skills {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 9px;
+
+  margin-bottom: 20px;
+}
+
+.competition-skills span {
+  padding: 10px 14px;
+
+  border-radius: 8px;
+
+  background: #eaf0ff;
+
+  color: #174a98;
+
+  font-size: 13px;
+
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+   ========================================================= */
+
+.competition-description {
+  margin: 0 0 24px;
+
+  color: #6480a8;
+
+  font-size: 15px;
+
+  line-height: 1.7;
+
+  text-align: center;
+
+  display: -webkit-box;
+
+  -webkit-line-clamp: 3;
+
+  -webkit-box-orient: vertical;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.competition-card-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: auto;
+  width: 88%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.competition-details-button,
+.competition-register-button {
+  height: 42px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* VIEW DETAILS */
+
+.competition-details-button {
+  background: white;
+
+  color: #16459a;
+
+  border: 1px solid #16459a;
+}
+
+.competition-details-button:hover {
+  background: #f1f5ff;
+}
+
+
+/* REGISTER */
+
+.competition-register-button {
+  background: #294da3;
+  color: white;
+  border: 1px solid #294da3;
+
+  cursor: pointer;
+  pointer-events: auto;
+  position: relative;
+  z-index: 10;
+}
+
+.competition-register-button:hover {
+  background: #1e3d87;
+
+  border-color: #1e3d87;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+  .competition-card {
+    min-height: 610px;
+  }
+
+}
+
+@media (max-width: 700px) {
+
+  .competition-card {
+    padding: 22px;
+
+    min-height: auto;
+  }
+
+  .competition-card-actions {
+    grid-template-columns: 1fr;
+  }
+
+ .competition-meta {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 10px;
+  margin-bottom: 24px;
+  width: 100%;
+}
+}

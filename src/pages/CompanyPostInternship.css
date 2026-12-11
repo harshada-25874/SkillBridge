@@ -1,0 +1,161 @@
+/* ================================
+   COMPANY POST INTERNSHIP
+================================ */
+
+.company-post-page {
+  min-height: 100vh;
+  background: #f8fafc;
+  padding: 110px 7% 70px;
+  box-sizing: border-box;
+}
+
+.company-post-header {
+  max-width: 1000px;
+  margin: 0 auto 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 25px;
+}
+
+.company-post-header span {
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.company-post-header h1 {
+  margin: 10px 0;
+  font-size: 34px;
+  color: #172033;
+}
+
+.company-post-header p {
+  color: #64748b;
+}
+
+.company-post-header a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.company-post-form {
+  max-width: 1000px;
+  margin: auto;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 15px;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+.company-post-section {
+  padding-bottom: 30px;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.company-post-section h2 {
+  margin: 0 0 25px;
+  font-size: 21px;
+  color: #172033;
+}
+
+.company-post-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.company-post-grid select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #dbe2ea;
+  border-radius: 7px;
+  font-size: 14px;
+  background: white;
+}
+
+.company-post-section textarea {
+  width: 100%;
+  min-height: 160px;
+  resize: vertical;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #dbe2ea;
+  border-radius: 7px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+}
+
+.company-post-section textarea:focus,
+.company-post-grid select:focus {
+  border-color: #2563eb;
+}
+
+.company-post-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.company-post-buttons a {
+  text-decoration: none;
+  color: #64748b;
+  border: 1px solid #dbe2ea;
+  padding: 12px 20px;
+  border-radius: 7px;
+  font-weight: 700;
+}
+
+.company-post-buttons button {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 7px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.company-post-buttons button:hover {
+  background: #1d4ed8;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+  .company-post-page {
+    padding: 100px 20px 50px;
+  }
+
+  .company-post-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .company-post-header h1 {
+    font-size: 28px;
+  }
+
+  .company-post-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .company-post-buttons {
+    flex-direction: column;
+  }
+
+  .company-post-buttons a,
+  .company-post-buttons button {
+    text-align: center;
+  }
+
+}

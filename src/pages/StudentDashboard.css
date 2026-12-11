@@ -1,0 +1,2013 @@
+
+
+/* =========================================================
+   STUDENT DASHBOARD
+========================================================= */
+
+.student-dashboard,
+.student-dashboard-layout {
+ 
+  width: 100%;
+  min-height: calc(100vh - 70px);
+  background: #f5f7fb;
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+
+/* =========================================================
+   SIDEBAR - RIGHT SIDE
+========================================================= */
+
+.student-dashboard-sidebar {
+  position: fixed;
+
+  /* MOVE SIDEBAR TO RIGHT */
+  right: auto;
+  left: 0;
+
+  top: 70px;
+
+  width: 250px;
+  min-width: 250px;
+  height: calc(100vh - 70px);
+
+  background: #042743;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  z-index: 900;
+  box-sizing: border-box;
+
+transition: width 0.15s ease;
+}
+
+
+/* OPEN */
+
+.student-dashboard-sidebar.sidebar-open {
+  width: 250px;
+  min-width: 250px;
+}
+
+/* CLOSED */
+
+.student-dashboard-sidebar.sidebar-closed {
+  width: 85px;
+  min-width: 85px;
+}
+
+/* =========================================================
+   SIDEBAR HEADER
+========================================================= */
+
+.student-sidebar-header {
+  width: 100%;
+  min-height: 190px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px 10px;
+
+  box-sizing: border-box;
+
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+
+/* STUDENT PROFILE */
+
+.student-sidebar-profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+
+  gap: 6px;
+}
+
+
+/* CIRCULAR PHOTO */
+
+.student-sidebar-profile-image {
+  width: 75px;
+  height: 75px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  border: 3px solid white;
+
+  margin-bottom: 5px;
+}
+
+
+/* STUDENT NAME */
+
+.student-sidebar-profile strong {
+  color: white;
+
+  font-size: 15px;
+  font-weight: 700;
+}
+
+
+/* STUDENT ROLE */
+
+.student-sidebar-profile span {
+  color: #b8c7d9;
+
+  font-size: 12px;
+}
+
+
+/* MENU BUTTON */
+
+.student-sidebar-menu-button {
+  position: absolute;
+
+  top: 15px;
+  right: 12px;
+
+  width: 35px;
+  height: 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: transparent;
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+
+  font-size: 22px;
+
+  cursor: pointer;
+}
+
+.student-sidebar-menu-button:hover {
+  background: rgba(255,255,255,0.12);
+}
+
+/* LOGO */
+
+.student-sidebar-logo {
+  width: 45px;
+  height: 45px;
+  min-width: 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #2563eb;
+  color: white;
+
+  border-radius: 10px;
+
+  font-size: 17px;
+  font-weight: 800;
+}
+
+/* BRAND */
+
+.student-sidebar-brand {
+  display: flex;
+  flex-direction: column;
+
+  margin-left: 12px;
+
+  white-space: nowrap;
+}
+
+.student-sidebar-brand strong {
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.student-sidebar-brand span {
+  margin-top: 3px;
+
+  color: #b8c7d9;
+  font-size: 12px;
+}
+
+/* =========================================================
+   MENU BUTTON
+========================================================= */
+
+.student-sidebar-menu-button {
+  margin-left: auto;
+
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: transparent;
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.student-sidebar-menu-button:hover {
+  background: rgba(255,255,255,0.12);
+}
+
+/* =========================================================
+   SIDEBAR MENU
+========================================================= */
+
+.student-sidebar-menu {
+  width: 100%;
+  padding: 20px 12px;
+
+  box-sizing: border-box;
+}
+
+.student-menu-title {
+  display: none;
+}
+
+/* =========================================================
+   SIDEBAR ITEM
+========================================================= */
+
+.student-sidebar-item {
+  width: 100%;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+
+padding: 7px 15px;
+  margin-bottom: 4px;
+
+  box-sizing: border-box;
+
+  background: transparent;
+  color: #d7e2ee;
+
+  border: none;
+  border-radius: 9px;
+
+  cursor: pointer;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  text-align: left;
+
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.student-sidebar-item:hover {
+  background: rgba(255,255,255,0.10);
+  color: white;
+}
+
+.student-sidebar-item.active {
+  background: #2563eb;
+  color: white;
+}
+
+/* ICON */
+
+.student-sidebar-icon {
+  width: 25px;
+  min-width: 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-right: 13px;
+
+  font-size: 18px;
+}
+
+/* NAME */
+
+.student-sidebar-name {
+  flex: 1;
+
+  white-space: nowrap;
+  overflow: hidden;
+
+  color: inherit;
+  font-size: 14px;
+}
+
+/* ARROW */
+
+.student-sidebar-arrow {
+  font-size: 15px;
+}
+
+/* =========================================================
+   CLOSED SIDEBAR
+========================================================= */
+
+.student-dashboard-sidebar.sidebar-closed .student-sidebar-header {
+  height: 85px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+}
+
+.student-dashboard-sidebar.sidebar-closed .student-sidebar-logo {
+  display: none;
+}
+
+.student-dashboard-sidebar.sidebar-closed .student-sidebar-brand {
+  display: none;
+}
+
+.student-dashboard-sidebar.sidebar-closed .student-sidebar-menu-button {
+  width: 45px;
+  height: 45px;
+
+  margin: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 24px;
+}
+
+.student-dashboard-sidebar.sidebar-closed .student-sidebar-menu {
+  padding: 20px 10px;
+}
+
+.student-dashboard-sidebar.sidebar-closed .student-sidebar-item {
+  justify-content: center;
+  padding: 0;
+}
+
+.student-dashboard-sidebar.sidebar-closed .student-sidebar-icon {
+  margin: 0;
+}
+
+.student-dashboard-sidebar.sidebar-closed .student-sidebar-name {
+  display: none;
+}
+
+.student-dashboard-sidebar.sidebar-closed .student-sidebar-arrow {
+  display: none;
+}
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
+.student-dashboard-main {
+  width: calc(100% - 250px);
+
+  margin-left: 250px;
+  margin-right: 0;
+
+  min-height: calc(100vh - 70px);
+
+  background: #f5f7fb;
+
+  box-sizing: border-box;
+
+  transition: margin-left 0.15s ease,
+              width 0.15s ease;
+}
+
+.student-dashboard-main.sidebar-is-open {
+  width: calc(100% - 250px);
+
+  margin-left: 250px;
+  margin-right: 0;
+}
+
+.student-dashboard-main.sidebar-is-closed {
+  width: calc(100% - 85px);
+
+  margin-left: 85px;
+  margin-right: 0;
+}
+
+/* =========================================================
+   DASHBOARD SECTION
+========================================================= */
+
+.student-dashboard-section {
+  width: 100%;
+  padding: 35px;
+
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   DASHBOARD HEADER
+========================================================= */
+
+.student-dashboard-header {
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+.student-dashboard-header h1 {
+  margin: 0;
+
+  color: #172033;
+
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.student-dashboard-header p {
+  margin: 7px 0 0;
+
+  color: #64748b;
+
+  font-size: 14px;
+}
+
+/* =========================================================
+   WELCOME
+========================================================= */
+
+.student-dashboard-welcome {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 25px;
+
+  margin-bottom: 28px;
+}
+
+.student-dashboard-welcome h1 {
+  margin: 0 0 8px;
+
+  color: #172033;
+
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+.student-dashboard-welcome p {
+  margin: 0;
+
+  color: #64748b;
+
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.dashboard-description {
+  padding-left: 30px;
+}
+
+.student-dashboard-label {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #2563eb;
+
+  font-size: 13px;
+  font-weight: 800;
+
+  letter-spacing: 1.3px;
+}
+
+/* AVATAR */
+
+.student-dashboard-avatar {
+  width: 68px;
+  height: 68px;
+
+  border-radius: 18px;
+
+  background: #e8efff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 32px;
+
+  flex-shrink: 0;
+}
+
+/* =========================================================
+   STATS
+========================================================= */
+
+.student-dashboard-stats {
+  width: 100%;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 16px;
+
+  margin-bottom: 22px;
+}
+
+.student-stat-card {
+  min-width: 0;
+
+  background: white;
+
+  border: 1px solid #e4e9f0;
+  border-radius: 11px;
+
+  padding: 19px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 13px;
+
+  box-sizing: border-box;
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.student-stat-card:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 9px 25px rgba(30,60,100,0.08);
+}
+
+.student-stat-icon {
+  width: 43px;
+  height: 43px;
+  min-width: 43px;
+
+  border-radius: 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 20px;
+}
+
+.student-stat-icon.blue {
+  background: #eaf2ff;
+}
+
+.student-stat-icon.purple {
+  background: #f0eaff;
+}
+
+.student-stat-icon.green {
+  background: #e8f8ef;
+}
+
+.student-stat-icon.orange {
+  background: #fff3e5;
+}
+
+.student-stat-card span {
+  display: block;
+
+  color: #778399;
+
+  font-size: 15px;
+}
+
+.student-stat-card strong {
+  display: block;
+
+  margin-top: 3px;
+
+  color: #172033;
+
+  font-size: 24px;
+}
+
+.student-stat-card small {
+  display: block;
+
+  margin-top: 3px;
+
+  color: #9aa5b5;
+
+  font-size: 13px;
+}
+
+/* =========================================================
+   DASHBOARD GRID
+========================================================= */
+
+.student-dashboard-grid {
+  width: 100%;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 20px;
+
+  margin-bottom: 20px;
+}
+
+/* CARD */
+
+.student-dashboard-card {
+  min-width: 0;
+
+  background: white;
+
+  border: 1px solid #e4e9f0;
+  border-radius: 11px;
+
+  padding: 24px;
+
+  box-sizing: border-box;
+}
+
+/* CARD HEADER */
+
+.student-card-header {
+  display: flex;
+
+  align-items: flex-start;
+  justify-content: space-between;
+
+  gap: 15px;
+}
+
+.student-card-header h2 {
+  margin: 0;
+
+  color: #172033;
+
+  font-size: 22px;
+}
+
+.student-card-label {
+  display: block;
+
+  color: #2563eb;
+
+  font-size: 13px;
+  font-weight: 800;
+
+  letter-spacing: 1.2px;
+
+  margin-bottom: 6px;
+}
+
+/* =========================================================
+   PROFILE PROGRESS
+========================================================= */
+
+.profile-progress-number {
+  width: 48px;
+  height: 48px;
+
+  border-radius: 50%;
+
+  background: #eff6ff;
+
+  border: 5px solid #3b82f6;
+
+  color: #2563eb;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  flex-shrink: 0;
+}
+
+.profile-progress-bar {
+  width: 100%;
+  height: 8px;
+
+  background: #e8edf4;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  margin: 22px 0 13px;
+}
+
+.profile-progress-bar div {
+  width: 78%;
+  height: 100%;
+
+  background: #2563eb;
+
+  border-radius: 20px;
+}
+
+/* =========================================================
+   QUICK ACTIONS
+========================================================= */
+
+.student-quick-actions {
+  width: 100%;
+
+  margin-top: 17px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+.student-quick-action {
+  width: 100%;
+  min-height: 52px;
+
+  border: 1px solid #e8edf3;
+
+  background: #fafbfd;
+
+  border-radius: 8px;
+
+  padding: 8px 11px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 11px;
+
+  text-align: left;
+
+  cursor: pointer;
+
+  box-sizing: border-box;
+
+  transition: 0.2s ease;
+}
+
+.student-quick-action:hover {
+  border-color: #c9d9f5;
+
+  background: #f4f8ff;
+
+  transform: translateX(3px);
+}
+
+.student-quick-action > span {
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+
+  border-radius: 7px;
+
+  background: #edf3ff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 16px;
+}
+
+.student-quick-action div {
+  flex: 1;
+  min-width: 0;
+}
+
+.student-quick-action strong {
+  display: block;
+
+  color: #263449;
+
+  font-size: 16px;
+}
+
+.student-quick-action small {
+  display: block;
+
+  margin-top: 2px;
+
+  color: #8a96a7;
+
+  font-size: 14px;
+}
+
+/* =========================================================
+   CAREER BANNER
+========================================================= */
+
+.student-career-banner {
+  width: 100%;
+
+  padding: 30px;
+
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #042743,
+    #0b4770
+  );
+
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 30px;
+
+  box-sizing: border-box;
+}
+
+.student-career-banner h2 {
+  margin: 0 0 9px;
+
+  color: white;
+
+  font-size: 30px;
+}
+
+.student-career-banner p {
+  max-width: 550px;
+
+  margin: 0;
+
+  color: #c2d5e6;
+
+  font-size: 16px;
+
+  line-height: 1.6;
+}
+
+.student-career-actions {
+  display: flex;
+
+  gap: 9px;
+
+  flex-shrink: 0;
+}
+
+.student-career-actions button {
+  height: 38px;
+
+  padding: 0 15px;
+
+  border-radius: 7px;
+
+  border: 1px solid rgba(255,255,255,0.25);
+
+  background: rgba(255,255,255,0.08);
+
+  color: white;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.student-career-actions button:first-child {
+  background: white;
+  color: #042743;
+}
+
+/* =========================================================
+   EXISTING PAGES
+========================================================= */
+
+.student-existing-page {
+  display: block;
+
+  width: 100%;
+  min-width: 0;
+
+  box-sizing: border-box;
+}
+
+.student-existing-page > * {
+  width: 100%;
+  min-width: 0;
+
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1100px) {
+
+  .student-dashboard-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .student-dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+
+  .student-dashboard-sidebar.sidebar-open {
+    width: 230px;
+    min-width: 230px;
+  }
+
+  .student-dashboard-main.sidebar-is-open {
+    margin-left: 230px;
+    width: calc(100% - 230px);
+  }
+
+  .student-dashboard-main {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 650px) {
+
+  .student-dashboard-sidebar.sidebar-open {
+    width: 220px;
+    min-width: 220px;
+  }
+
+  .student-dashboard-main.sidebar-is-open {
+    margin-left: 220px;
+    width: calc(100% - 220px);
+  }
+
+  .student-dashboard-main.sidebar-is-closed {
+    margin-left: 85px;
+    width: calc(100% - 85px);
+  }
+
+  .student-dashboard-main {
+    padding: 15px;
+  }
+
+  .student-dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .student-dashboard-welcome {
+    align-items: flex-start;
+  }
+
+  .student-dashboard-welcome h1 {
+    font-size: 27px;
+  }
+
+  .student-dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .student-career-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .student-career-actions {
+    width: 100%;
+  }
+
+  .student-career-actions button {
+    flex: 1;
+  }
+}
+
+
+
+/* =========================================
+   SKILL ASSESSMENT INSIDE STUDENT DASHBOARD
+========================================= */
+
+.student-existing-page {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.student-existing-page > * {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.student-existing-page .skill-assessment-page {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   STUDENT DASHBOARD - SKILL ASSESSMENT
+   This affects ONLY Skill Assessment inside Student Dashboard
+========================================================= */
+
+.student-assessment-wrapper {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Keep the existing SkillAssessment page inside dashboard */
+.student-assessment-wrapper .skill-assessment-page {
+  width: 100%;
+  min-height: calc(100vh - 70px);
+  margin: 0;
+  padding: 35px;
+  box-sizing: border-box;
+}
+
+/* Assessment content should use the complete dashboard width */
+.student-assessment-wrapper .skill-assessment-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* Header */
+.student-assessment-wrapper .skill-assessment-header {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Skill selection */
+.student-assessment-wrapper .skill-selection-card {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Test */
+.student-assessment-wrapper .test-card {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Questions */
+.student-assessment-wrapper .assessment-question {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Options */
+.student-assessment-wrapper .assessment-options {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Result */
+.student-assessment-wrapper .assessment-result {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+  .student-assessment-wrapper .skill-assessment-page {
+    padding: 20px 15px;
+  }
+
+  .student-assessment-wrapper .skill-assessment-container {
+    width: 100%;
+  }
+}
+
+
+/* =========================================================
+   SKILL ASSESSMENT PAGE
+   ========================================================= */
+
+.skill-assessment-page {
+  min-height: calc(100vh - 78px);
+  padding: 30px 34px 60px;
+  background: #ffffff;
+  color: #17233f;
+  box-sizing: border-box;
+}
+
+/* MAIN LAYOUT */
+
+.assessment-layout {
+  width: 100%;
+  max-width: 1470px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 405px;
+  gap: 30px;
+  align-items: start;
+}
+
+.assessment-main {
+  min-width: 0;
+}
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.assessment-hero {
+  min-height: 205px;
+  border-radius: 10px;
+  background: linear-gradient(
+    110deg,
+    #f0f2ff 0%,
+    #f6f7ff 55%,
+    #eef0ff 100%
+  );
+  display: flex;
+  align-items: center;
+  padding: 25px 38px;
+  box-sizing: border-box;
+  overflow: hidden;
+  border: 1px solid #edf0ff;
+}
+
+.assessment-hero-image {
+  width: 225px;
+  height: 155px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.laptop-icon {
+  width: 125px;
+  height: 82px;
+  border: 8px solid #394bd5;
+  border-radius: 8px;
+  background: #5965ec;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 34px;
+  font-weight: 700;
+  box-shadow: 0 10px 25px rgba(69, 83, 218, 0.25);
+}
+
+.laptop-icon::after {
+  content: "";
+  position: absolute;
+  bottom: 22px;
+  width: 160px;
+  height: 9px;
+  background: #273dc2;
+  border-radius: 10px;
+}
+
+.hero-lines {
+  position: absolute;
+  right: 5px;
+  top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.hero-lines span {
+  display: block;
+  width: 48px;
+  height: 6px;
+  background: #6571ec;
+  border-radius: 10px;
+}
+
+.hero-lines span:nth-child(2) {
+  width: 30px;
+}
+
+.hero-lines span:nth-child(3) {
+  width: 40px;
+}
+
+.assessment-hero-content h1 {
+  margin: 0 0 14px;
+  font-size: 43px;
+  line-height: 1.1;
+  font-weight: 750;
+  color: #17284b;
+}
+
+.assessment-hero-content p {
+  margin: 0;
+  font-size: 19px;
+  line-height: 1.55;
+  color: #43587f;
+}
+
+/* =========================================================
+   CHOOSE TECHNOLOGY
+   ========================================================= */
+/*
+.choose-skill-section {
+  padding-top: 30px;
+}*/
+
+.choose-skill-section h2 {
+  margin: 0;
+  font-size: 27px;
+  color: #17284b;
+}
+
+.section-description {
+  margin: 10px 0 25px;
+  color: #6a7fa5;
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 950px;
+}
+
+/* =========================================================
+   SKILL GRID
+   ========================================================= */
+
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.skill-card {
+  min-height: 202px;
+  padding: 21px;
+  border-radius: 8px;
+  position: relative;
+  cursor: pointer;
+  box-sizing: border-box;
+  border: 1px solid transparent;
+  transition: 0.25s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(33, 54, 100, 0.12);
+}
+
+.skill-card-selected {
+  border: 2px solid #6550e8;
+  box-shadow: 0 8px 25px rgba(101, 80, 232, 0.18);
+}
+
+.skill-card-0 {
+  background: #fff9e7;
+  border-color: #f4df9c;
+}
+
+.skill-card-1 {
+  background: #fff0f3;
+  border-color: #f5cbd4;
+}
+
+.skill-card-2 {
+  background: #eef8ff;
+  border-color: #c8e4fb;
+}
+
+.skill-card-3 {
+  background: #fff4eb;
+  border-color: #f5d7bd;
+}
+
+.skill-card-4 {
+  background: #edf7ff;
+  border-color: #c6e1fa;
+}
+
+.skill-card-5 {
+  background: #eafcff;
+  border-color: #c2ebf2;
+}
+
+.skill-card-6 {
+  background: #f3efff;
+  border-color: #ddd3fb;
+}
+
+.skill-card-7 {
+  background: #edfff5;
+  border-color: #c7ecd7;
+}
+
+.skill-card-8 {
+  background: #eef7ff;
+  border-color: #c7e0f7;
+}
+
+.skill-card-9 {
+  background: #f4f0ff;
+  border-color: #ddd2fb;
+}
+
+.skill-icon {
+  width: 62px;
+  height: 62px;
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 27px;
+  font-weight: 800;
+  background: white;
+  box-shadow: 0 4px 12px rgba(30, 55, 100, 0.08);
+  margin-bottom: 20px;
+}
+
+.skill-card-0 .skill-icon {
+  color: #111;
+  background: #ffd927;
+}
+
+.skill-card-1 .skill-icon {
+  color: #d83131;
+}
+
+.skill-card-2 .skill-icon {
+  color: #317bb8;
+}
+
+.skill-card-3 .skill-icon {
+  color: #f15b32;
+}
+
+.skill-card-4 .skill-icon {
+  color: #2475dc;
+}
+
+.skill-card-5 .skill-icon {
+  color: #00bfe8;
+}
+
+.skill-card-6 .skill-icon {
+  color: #633cd5;
+}
+
+.skill-card-7 .skill-icon {
+  color: #209d57;
+}
+
+.skill-card-8 .skill-icon {
+  color: #226ab0;
+}
+
+.skill-card-9 .skill-icon {
+  color: #7244d7;
+}
+
+.skill-card h3 {
+  margin: 0 0 6px;
+  font-size: 19px;
+  color: #17233f;
+}
+
+.skill-card p {
+  margin: 0;
+  color: #65789a;
+  font-size: 14px;
+}
+
+.skill-arrow {
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.7);
+  color: #3657a7;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* =========================================================
+   SELECTED SKILL
+   ========================================================= */
+
+.selected-skill-box {
+  margin-top: 24px;
+  padding: 17px 20px;
+  background: #f6f4ff;
+  border: 1px solid #ddd6ff;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.selected-skill-box span {
+  display: block;
+  color: #7a78a0;
+  font-size: 12px;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.selected-skill-box strong {
+  font-size: 20px;
+  color: #3424a8;
+}
+
+.start-assessment-btn {
+  border: none;
+  background: linear-gradient(135deg, #6845e8, #5430d5);
+  color: white;
+  padding: 13px 23px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 7px 18px rgba(94, 65, 220, 0.25);
+}
+
+/* =========================================================
+   RIGHT SIDEBAR
+   ========================================================= */
+
+.assessment-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* GOAL CARD */
+
+.goal-card {
+  padding: 30px;
+  border-radius: 9px;
+  background: linear-gradient(
+    135deg,
+    #f8f4ff,
+    #f1edff
+  );
+  border: 1px solid #ddd4ff;
+}
+
+.goal-icon {
+  font-size: 56px;
+  margin-bottom: 15px;
+}
+
+.goal-card h2 {
+  margin: 0 0 10px;
+  font-size: 24px;
+  color: #17233f;
+}
+
+.goal-card p {
+  margin: 0 0 24px;
+  color: #596b8d;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.goal-card button {
+  border: none;
+  background: linear-gradient(
+    135deg,
+    #7042e8,
+    #5530d8
+  );
+  color: white;
+  padding: 13px 22px;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(92, 54, 215, 0.25);
+}
+
+/* WHY CARD */
+
+.why-card {
+  padding: 25px 23px;
+  background: white;
+  border: 1px solid #dce3ee;
+  border-radius: 9px;
+}
+
+.why-card > h2 {
+  margin: 0 0 22px;
+  font-size: 22px;
+  color: #17233f;
+}
+
+.benefit-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 23px;
+}
+
+.benefit-item:last-child {
+  margin-bottom: 0;
+}
+
+.benefit-icon {
+  width: 53px;
+  height: 53px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.benefit-icon.green {
+  background: #e4f8ee;
+}
+
+.benefit-icon.purple {
+  background: #eee8ff;
+}
+
+.benefit-icon.blue {
+  background: #e7f1ff;
+}
+
+.benefit-icon.pink {
+  background: #ffe8ef;
+}
+
+.benefit-item h3 {
+  margin: 4px 0 5px;
+  font-size: 15px;
+  color: #182541;
+}
+
+.benefit-item p {
+  margin: 0;
+  color: #687b9e;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* =========================================================
+   TEST PAGE
+   ========================================================= */
+
+.assessment-test-page {
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.test-header {
+  padding: 28px;
+  border-radius: 12px;
+  background: linear-gradient(
+    135deg,
+    #f1efff,
+    #f7f8ff
+  );
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.test-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #6945dc;
+  letter-spacing: 1px;
+}
+
+.test-header h1 {
+  margin: 7px 0;
+  font-size: 32px;
+}
+
+.test-header p {
+  margin: 0;
+  color: #647695;
+}
+
+.question-count {
+  padding: 10px 16px;
+  background: white;
+  border-radius: 8px;
+  font-weight: 700;
+  color: #5b43ce;
+}
+
+.questions-container {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.question-card {
+  background: white;
+  border: 1px solid #dfe5ef;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.question-number {
+  color: #6543d7;
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.question-card h2 {
+  font-size: 19px;
+  line-height: 1.5;
+  margin: 0 0 20px;
+  color: #1c2944;
+}
+
+.options-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.option-item {
+  padding: 14px 16px;
+  border: 1px solid #dce3ed;
+  border-radius: 8px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.option-item:hover {
+  background: #f7f5ff;
+  border-color: #8b76e9;
+}
+
+.option-item input {
+  accent-color: #6543db;
+}
+
+.selected-option {
+  background: #f2efff;
+  border-color: #6846dd;
+}
+
+.submit-section {
+  display: flex;
+  justify-content: center;
+  padding: 30px 0;
+}
+
+.submit-assessment-btn {
+  border: none;
+  background: linear-gradient(
+    135deg,
+    #6845e8,
+    #5230d4
+  );
+  color: white;
+  padding: 14px 30px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* =========================================================
+   RESULT
+   ========================================================= */
+
+.assessment-result-page {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.result-card {
+  width: 500px;
+  max-width: 100%;
+  text-align: center;
+  padding: 45px 30px;
+  background: white;
+  border: 1px solid #e0e4ed;
+  border-radius: 15px;
+  box-shadow: 0 15px 45px rgba(38, 52, 86, 0.1);
+}
+
+.result-icon {
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.result-card h1 {
+  margin: 0;
+    font-size: 42px;
+  color: #182541;
+  white-space: nowrap;
+
+}
+
+.result-skill {
+  color: #6c4bdc;
+  font-weight: 700;
+  margin: 8px 0 25px;
+}
+
+.score-circle {
+  width: 145px;
+  height: 145px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: #f1edff;
+  border: 9px solid #7253e5;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.score-circle strong {
+  font-size: 40px;
+  color: #5232c8;
+}
+
+.score-circle span {
+  color: #7b7893;
+}
+
+.result-message {
+  color: #657695;
+}
+
+.take-again-btn {
+  border: none;
+  background: #6541d8;
+  color: white;
+  padding: 13px 24px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1200px) {
+  .assessment-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .assessment-sidebar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .skill-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .skill-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .assessment-hero-content h1 {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 650px) {
+ .skill-assessment-page {
+  min-height: 100vh;
+    margin-top: 100px;
+  padding: 100px 7% 70px;
+}
+  .assessment-hero {
+    padding: 25px;
+  }
+
+  .assessment-hero-image {
+    display: none;
+  }
+
+  .skill-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .assessment-sidebar {
+    grid-template-columns: 1fr;
+  }
+
+  .selected-skill-box {
+    flex-direction: column;
+    gap: 15px;
+    align-items: stretch;
+  }
+
+  .test-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+}
+
+
+
+
+.incorrect-answers-section {
+  width: 100%;
+  margin-top: 30px;
+  text-align: left;
+}
+
+.incorrect-title {
+  margin-bottom: 20px;
+  font-size: 24px;
+  text-align: left;
+}
+
+.incorrect-question-card {
+  background: #f8f9fc;
+  border: 1px solid #e1e5eb;
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 15px;
+}
+
+.incorrect-question {
+  margin: 0 0 12px;
+  line-height: 1.5;
+}
+
+.your-answer {
+  margin: 8px 0;
+  color: #d9534f;
+}
+
+.correct-answer {
+  margin: 8px 0;
+  color: #198754;
+  font-weight: 600;
+}
+
+
+.technology-icon {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+
+.student-sidebar-profile-circle {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: transparent;
+  border: 2px solid white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.student-sidebar-default-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.student-sidebar-default-icon svg {
+  width: 30px;
+  height: 30px;
+  fill: white;
+}
+
+
+/* =========================================
+   STUDENT DASHBOARD INNER PAGES
+   ========================================= */
+
+.student-existing-page {
+  width: 100%;
+}
+
+/* TOP INFORMATION TEXT */
+
+.section-info {
+  padding: 15px 30px 5px;
+}
+
+.section-info span {
+  font-size: 12px;
+  font-weight: 700;
+  color: #2563eb;
+  letter-spacing: 1px;
+}
+
+.section-info p {
+  margin: 5px 0 0;
+  font-size: 14px;
+  color: #64748b;
+}
+
+
+.student-dashboard-topbar {
+  display: none !important;
+}
+
+/* =========================================
+   COMPLETE PROFILE BUTTON
+========================================= */
+
+.student-primary-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 210px;
+  height: 48px;
+
+  margin: 22px auto 0;
+
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #1d4ed8
+  );
+
+  color: white;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 8px 18px rgba(37, 99, 235, 0.25);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.student-primary-action:hover {
+  transform: translateY(-3px);
+
+  background: linear-gradient(
+    135deg,
+    #1d4ed8,
+    #1e40af
+  );
+
+  box-shadow:
+    0 12px 25px rgba(37, 99, 235, 0.35);
+}
+
+.student-primary-action:active {
+  transform: translateY(-1px);
+}
+
+
+

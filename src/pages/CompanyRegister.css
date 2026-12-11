@@ -1,0 +1,116 @@
+/* ================================
+   COMPANY AUTHENTICATION
+================================ */
+
+.company-auth-page {
+  min-height: 100vh;
+  background: #f8fafc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 110px 20px 50px;
+  box-sizing: border-box;
+}
+
+.company-auth-card {
+  width: 430px;
+  background: white;
+  padding: 38px;
+  border-radius: 15px;
+  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.08);
+}
+
+.company-auth-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.company-auth-header > span {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.company-auth-header h1 {
+  margin: 10px 0;
+  color: #172033;
+}
+
+.company-auth-header p {
+  color: #64748b;
+}
+
+.company-form-group {
+  margin-bottom: 18px;
+}
+
+.company-form-group label {
+  display: block;
+  margin-bottom: 7px;
+  color: #172033;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.company-form-group input,
+.company-profile-field input,
+.company-description textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #dbe2ea;
+  border-radius: 7px;
+  font-size: 14px;
+  outline: none;
+}
+
+.company-form-group input:focus,
+.company-profile-field input:focus,
+.company-description textarea:focus {
+  border-color: #2563eb;
+}
+
+.company-main-btn,
+.company-login-btn {
+  width: 100%;
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 13px;
+  border-radius: 7px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.company-main-btn:hover,
+.company-login-btn:hover {
+  background: #1d4ed8;
+}
+
+.company-error {
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 11px;
+  border-radius: 7px;
+  margin-bottom: 18px;
+  font-size: 13px;
+}
+
+.company-bottom-text,
+.company-back-home {
+  text-align: center;
+  font-size: 13px;
+}
+
+.company-bottom-text a,
+.company-back-home {
+  color: #2563eb;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.company-back-home {
+  display: block;
+  margin-top: 20px;
+}

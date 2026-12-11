@@ -1,0 +1,1390 @@
+/* =====================================================
+   STUDENT PROFILE PAGE
+   ===================================================== */
+
+.student-profile-page {
+   padding-top: 10px;
+  min-height: 100vh;
+  background-color: #f5f7fb;
+  padding-bottom: 60px;
+}
+
+/* Profile Header */
+
+.student-profile-header {
+  background: linear-gradient(
+    135deg,
+    #eaf1ff,
+    #f7f9ff
+  );
+
+  padding: 45px 8%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 30px;
+}
+
+
+.profile-main-info {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+
+.profile-photo-container {
+  position: relative;
+}
+
+
+.profile-photo,
+.profile-photo-placeholder {
+  width: 115px;
+  height: 115px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  border: 5px solid white;
+
+  box-shadow: 0 5px 20px rgba(
+    30,
+    58,
+    138,
+    0.15
+  );
+}
+
+
+.profile-photo-placeholder {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: #315dcc;
+
+  color: white;
+
+  font-size: 45px;
+
+  font-weight: bold;
+}
+
+
+.photo-upload-button {
+  position: absolute;
+
+  right: 0;
+  bottom: 5px;
+
+  width: 34px;
+  height: 34px;
+
+  border-radius: 50%;
+
+  background-color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  box-shadow: 0 3px 10px rgba(
+    0,
+    0,
+    0,
+    0.15
+  );
+}
+
+
+.profile-title h1 {
+  color: #172d5f;
+
+  margin: 0 0 7px;
+
+  font-size: 32px;
+}
+
+
+.profile-title p {
+  color: #64718a;
+
+  margin: 5px 0;
+}
+
+
+.profile-links {
+  display: flex;
+
+  gap: 15px;
+
+  margin-top: 12px;
+}
+
+
+.profile-links a {
+  color: #315dcc;
+
+  text-decoration: none;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+
+.profile-links a:hover {
+  text-decoration: underline;
+}
+
+
+.edit-profile-button {
+  background-color: #315dcc;
+
+  padding: 12px 22px;
+
+  margin: 0;
+
+  border-radius: 7px;
+}
+
+
+.edit-profile-button:hover {
+  background-color: #254eb3;
+}
+
+
+/* Stats */
+
+.profile-stat-grid {
+  max-width: 1100px;
+
+  margin: -25px auto 30px;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 15px;
+
+  position: relative;
+}
+
+
+.profile-stat-card {
+  background-color: white;
+
+  padding: 20px;
+
+  text-align: center;
+
+  border-radius: 10px;
+
+  box-shadow: 0 4px 15px rgba(
+    30,
+    58,
+    138,
+    0.07
+  );
+}
+
+
+.profile-stat-card strong {
+  display: block;
+
+  color: #315dcc;
+
+  font-size: 25px;
+}
+
+
+.profile-stat-card span {
+  color: #68758b;
+
+  font-size: 13px;
+}
+
+
+/* Layout */
+
+.profile-layout {
+  width: auto;
+  margin-left: 200px;
+  margin-right: 200px;
+  max-width: none;
+  box-sizing: border-box;
+}
+
+/* Sections */
+
+.profile-section {
+  background-color: white;
+
+  padding: 28px;
+
+  border-radius: 10px;
+
+  margin-bottom: 22px;
+
+  border: 1px solid #e3e7ef;
+
+  box-shadow: 0 3px 12px rgba(
+    40,
+    65,
+    110,
+    0.04
+  );
+}
+
+
+.profile-section h2 {
+  margin-top: 0;
+
+  color: #1b315f;
+
+  font-size: 21px;
+}
+
+
+.profile-section > p {
+  color: #66738a;
+
+  line-height: 1.7;
+}
+
+
+.section-heading {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 20px;
+}
+
+
+.section-heading h2 {
+  margin: 0;
+}
+
+
+.section-heading span {
+  color: #718099;
+
+  font-size: 13px;
+}
+
+
+
+/* =========================
+   PERSONAL INFORMATION
+========================= */
+
+/* =========================================
+   PERSONAL INFORMATION - FINAL
+========================================= */
+
+.profile-section {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 22px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+}
+
+.profile-section h2 {
+  margin: 0 0 22px 0;
+  color: #172033;
+  font-size: 22px;
+  font-weight: 700;
+  text-align: left;
+}
+
+/* Information cards container */
+
+.personal-info-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* Individual information card */
+
+.personal-info-card {
+  width: 100%;
+  box-sizing: border-box;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 16px 18px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+
+  min-height: 72px;
+
+  transition: 0.2s ease;
+}
+
+.personal-info-card:hover {
+  border-color: #2563eb;
+  background: #f8fbff;
+  transform: translateY(-2px);
+}
+
+/* Label */
+
+.personal-info-label {
+  display: block;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 7px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+/* Actual value */
+
+.personal-info-card strong {
+  display: block;
+  color: #172033;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: left;
+  word-break: break-word;
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+
+  .personal-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .personal-info-card {
+    min-height: 65px;
+  }
+}
+
+
+
+/* Education */
+
+.education-card {
+  display: flex;
+
+  gap: 18px;
+
+  align-items: center;
+}
+
+
+.education-icon {
+  width: 55px;
+  height: 55px;
+
+  border-radius: 10px;
+
+  background-color: #eaf0ff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 25px;
+}
+
+
+.education-card h3 {
+  color: #24375b;
+
+  margin: 0 0 7px;
+}
+
+
+.education-card p {
+  color: #6d7a90;
+
+  margin: 0 0 10px;
+}
+
+
+.education-details {
+  display: flex;
+
+  gap: 15px;
+
+  flex-wrap: wrap;
+
+  color: #52637f;
+
+  font-size: 13px;
+}
+
+
+/* Tags */
+
+.profile-tags {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 9px;
+}
+
+
+.profile-tag {
+  background-color: #edf3ff;
+
+  color: #315daa;
+
+  padding: 8px 12px;
+
+  border-radius: 18px;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 6px;
+}
+
+
+.profile-tag button {
+  background: none;
+
+  color: #315daa;
+
+  border: none;
+
+  padding: 0;
+
+  margin: 0;
+
+  font-size: 16px;
+}
+
+
+.profile-tag button:hover {
+  color: #d33;
+}
+
+
+/* Add Item */
+
+.add-item-box {
+  display: flex;
+
+  gap: 10px;
+
+  margin-top: 20px;
+}
+
+
+.add-item-box input {
+  flex: 1;
+
+  padding: 11px;
+
+  border: 1px solid #d5dce7;
+
+  border-radius: 6px;
+
+  outline: none;
+}
+
+
+.add-item-box input:focus {
+  border-color: #315dcc;
+}
+
+
+.add-item-box button {
+  margin: 0;
+
+  font-size: 13px;
+}
+
+
+/* Projects */
+
+.project-card {
+  padding: 20px;
+
+  background-color: #f8faff;
+
+  border: 1px solid #e2e8f3;
+
+  border-radius: 8px;
+
+  margin-bottom: 15px;
+}
+
+
+.project-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+
+.project-header h3 {
+  color: #263a62;
+
+  margin: 0;
+}
+
+
+.project-card > p {
+  color: #68758b;
+
+  line-height: 1.6;
+}
+
+
+.delete-item {
+  background: none;
+
+  color: #718099;
+
+  margin: 0;
+
+  padding: 5px;
+}
+
+
+.delete-item:hover {
+  color: #d33;
+}
+
+
+/* Add Form */
+
+.add-form {
+  margin-top: 20px;
+
+  padding: 20px;
+
+  background-color: #f7f9fc;
+
+  border-radius: 8px;
+}
+
+
+.add-form h3 {
+  color: #2b3e61;
+
+  margin-top: 0;
+}
+
+
+.add-form input,
+.add-form textarea {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  padding: 11px;
+
+  border: 1px solid #d4dce8;
+
+  border-radius: 6px;
+
+  margin-bottom: 12px;
+
+  outline: none;
+
+  font-family: Arial, sans-serif;
+}
+
+
+.add-form textarea {
+  min-height: 80px;
+
+  resize: vertical;
+}
+
+
+.add-form input:focus,
+.add-form textarea:focus {
+  border-color: #315dcc;
+}
+
+
+.add-form button {
+  margin: 0;
+}
+
+/* =========================================================
+   CERTIFICATE + ACHIEVEMENT OUTER CARD
+   SAME STYLE AS GITHUB PROJECT CARD
+========================================================= */
+
+.certificate-card,
+.achievement-card {
+  width: 100%;
+  display: block;
+  position: relative;
+  padding: 22px 26px;
+  margin: 0 0 24px 0;
+
+ background: #f7f9fc;
+  border: 1px solid #dce4f2;
+
+  border-radius: 14px;
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   CERTIFICATE + ACHIEVEMENT HEADER
+========================================================= */
+
+.certificate-header,
+.achievement-header {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* LEFT CONTENT */
+
+.certificate-header > div,
+.achievement-header > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.certificate-header h3,
+.achievement-header h3 {
+  margin: 0 0 8px 0;
+  color: #172033;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.certificate-header p,
+.achievement-header p {
+  margin: 0;
+  color: #667085;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   DELETE BUTTON - RIGHT SIDE
+========================================================= */
+
+.certificate-card .delete-item,
+.achievement-card .delete-item {
+  margin-left: auto;
+  flex-shrink: 0;
+
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #ffffff;
+  border: 1px solid #cfd4dc;
+  border-radius: 0;
+
+  cursor: pointer;
+  font-size: 17px;
+}
+
+
+/* =========================================================
+   CERTIFICATE / ACHIEVEMENT DOCUMENT BOX
+========================================================= */
+/* =====================================================
+   CERTIFICATE + ACHIEVEMENT DOCUMENT BOX
+   SAME STYLE AS GITHUB PROJECT LINK
+===================================================== */
+
+.certificate-card .document-link-card,
+.achievement-card .document-link-card {
+
+  width: 100%;
+  min-height: 108px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 22px;
+
+  margin-top: 28px;
+
+  padding: 18px 26px;
+
+  background: #f2f7ff;
+
+  border: 2px solid #c8ddff;
+
+  border-radius: 18px;
+
+  box-sizing: border-box;
+
+  text-decoration: none;
+
+  transition: 0.25s ease;
+}
+
+/* DOCUMENT ICON */
+
+.certificate-card .document-link-icon,
+.achievement-card .document-link-icon {
+  width: 60px;
+  height: 60px;
+  min-width: 60px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #ffffff;
+  border-radius: 12px;
+
+  font-size: 27px;
+}
+
+
+/* DOCUMENT TEXT */
+
+.certificate-card .document-link-content,
+.achievement-card .document-link-content {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+}
+
+.certificate-card .document-link-content h4,
+.achievement-card .document-link-content h4 {
+  margin: 0 0 7px 0;
+
+  color: #172033;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.certificate-card .document-link-content span,
+.achievement-card .document-link-content span {
+  display: block;
+
+  color: #1769e0;
+  font-size: 16px;
+  line-height: 1.5;
+
+  text-decoration: underline;
+
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+
+/* =========================================================
+   ARROW
+========================================================= */
+
+.certificate-card .document-link-arrow,
+.achievement-card .document-link-arrow {
+  width: 35px;
+  min-width: 35px;
+
+  margin-left: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #1769e0;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   HOVER
+========================================================= */
+
+.certificate-card .document-link-card:hover,
+.achievement-card .document-link-card:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+
+  border-color: #b8d3ff;
+}
+
+
+/* ================================
+   PROJECT CARD
+================================ */
+
+.project-card {
+  width: 100%;
+  padding: 24px 26px;
+  margin-bottom: 24px;
+  background: #f7f9fc;
+  border: 1px solid #dce4f2;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+
+/* PROJECT HEADER */
+
+.project-header {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.project-title-area {
+  flex: 1;
+  min-width: 0;
+}
+
+.project-header h3 {
+  margin: 0;
+  color: #172033;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+
+/* DELETE BUTTON - RIGHT SIDE */
+
+.project-header .delete-item {
+  margin-left: auto;
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #ffffff;
+  border: 1px solid #9ca3af;
+  border-radius: 0;
+
+  cursor: pointer;
+  font-size: 17px;
+  flex-shrink: 0;
+}
+
+
+/* PROJECT LINKS */
+
+.project-links {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 28px;
+}
+
+
+/* LINK CARD */
+
+.project-link-card {
+  width: 100%;
+  min-height: 108px;
+
+  display: flex;
+  align-items: center;
+  gap: 22px;
+
+  padding: 18px 26px;
+  box-sizing: border-box;
+
+  border-radius: 18px;
+  text-decoration: none;
+
+  transition: 0.25s ease;
+}
+
+
+/* GITHUB */
+
+.github-link {
+  background: #f2f7ff;
+  border: 2px solid #c8ddff;
+}
+
+
+/* SCREENSHOT */
+
+.screenshot-link {
+  background: #effcfb;
+  border: 2px solid #c8eeea;
+}
+
+
+/* HOVER */
+
+.project-link-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ICON */
+
+.project-link-icon {
+  width: 64px;
+  height: 64px;
+  min-width: 64px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #ffffff;
+  border-radius: 14px;
+
+  font-size: 30px;
+}
+
+
+/* CONTENT */
+
+.project-link-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.project-link-content h4 {
+  margin: 0 0 8px;
+
+  color: #172033;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.project-link-content span {
+  display: block;
+
+  color: #1769e0;
+  font-size: 18px;
+  line-height: 1.5;
+
+  text-decoration: underline;
+
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+
+/* ARROW */
+
+.project-link-arrow {
+  width: 42px;
+  min-width: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #1769e0;
+  font-size: 36px;
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   RESUME
+========================================================= */
+
+.resume-box {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px;
+  background: #f7f9fc;
+  border: 1px solid #dce4f2;
+  border-radius: 14px;
+  box-sizing: border-box;
+}
+
+.resume-icon {
+  width: 60px;
+  height: 60px;
+  min-width: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  border-radius: 12px;
+  font-size: 28px;
+}
+
+.resume-box > div:nth-child(2) {
+  flex: 1;
+  min-width: 0;
+}
+
+.resume-box h3 {
+  margin: 0 0 7px;
+  color: #172033;
+  font-size: 18px;
+}
+
+.resume-box p {
+  margin: 0 0 8px;
+  color: #667085;
+  font-size: 14px;
+}
+
+.resume-box a {
+  color: #1769e0;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.resume-upload-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 18px;
+  background: #315dcc;
+  color: #ffffff;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: 0.25s ease;
+}
+
+.resume-upload-button:hover {
+  background: #254eb3;
+  transform: translateY(-1px);
+}
+
+
+/* =========================================
+   PROFILE ACTION BUTTONS
+========================================= */
+
+.profile-action-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #315dcc;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.profile-action-button:hover {
+  background: #254eb3;
+  transform: translateY(-1px);
+}
+
+.profile-action-button:active {
+  transform: translateY(0);
+}
+
+/* Add buttons */
+
+.add-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #315dcc;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.add-button:hover {
+  background: #254eb3;
+  transform: translateY(-1px);
+}
+
+.add-button:active {
+  transform: translateY(0);
+}
+
+/* Skill Gap */
+
+.skill-gap-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #315dcc;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.skill-gap-button:hover {
+  background: #254eb3;
+  transform: translateY(-1px);
+}
+
+
+/* =========================================
+   EDIT PROFILE MODAL
+========================================= */
+
+.profile-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(0, 0, 0, 0.55);
+
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.edit-profile-modal {
+  position: relative;
+
+  width: 100%;
+  max-width: 850px;
+  max-height: 90vh;
+
+  overflow-y: auto;
+
+  background: #ffffff;
+
+  border-radius: 16px;
+
+  padding: 30px;
+
+  box-sizing: border-box;
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+/* Close Button */
+
+.close-profile-modal {
+  position: absolute;
+
+  top: 15px;
+  right: 18px;
+
+  border: none;
+  background: transparent;
+
+  font-size: 28px;
+
+  cursor: pointer;
+
+  color: #64748b;
+}
+
+.close-profile-modal:hover {
+  color: #172033;
+}
+
+/* Modal Heading */
+
+.edit-profile-modal h2 {
+  margin: 0 0 8px;
+
+  color: #172033;
+
+  font-size: 25px;
+}
+
+.edit-profile-modal > p {
+  margin-bottom: 25px;
+
+  color: #64748b;
+}
+
+/* Form Grid */
+
+.edit-form-grid {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 18px;
+}
+
+.edit-form-grid > div {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 7px;
+}
+
+.edit-form-grid label {
+  font-weight: 600;
+
+  color: #172033;
+}
+
+/* Inputs */
+
+.edit-form-grid input,
+.edit-form-grid textarea,
+.edit-form-grid select {
+  width: 100%;
+
+  padding: 11px 12px;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 8px;
+
+  box-sizing: border-box;
+
+  outline: none;
+
+  font-size: 14px;
+}
+
+.edit-form-grid input:focus,
+.edit-form-grid textarea:focus,
+.edit-form-grid select:focus {
+  border-color: #315dcc;
+}
+
+/* Full Width Field */
+
+.full-edit-field {
+  grid-column: 1 / -1;
+}
+
+.full-edit-field textarea {
+  min-height: 100px;
+
+  resize: vertical;
+}
+
+/* Modal Buttons */
+
+.edit-modal-buttons {
+  display: flex;
+
+  justify-content: flex-end;
+
+  gap: 12px;
+
+  margin-top: 25px;
+}
+
+.cancel-edit-button,
+.save-profile-button {
+  padding: 11px 20px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  font-weight: 600;
+
+  font-size: 14px;
+}
+
+.cancel-edit-button {
+  border: 1px solid #d1d5db;
+
+  background: #ffffff;
+
+  color: #374151;
+}
+
+.save-profile-button {
+  border: none;
+
+  background: #315dcc;
+
+  color: #ffffff;
+}
+
+.save-profile-button:hover {
+  background: #254eb3;
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+  .edit-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full-edit-field {
+    grid-column: auto;
+  }
+
+  .edit-profile-modal {
+    padding: 22px;
+  }
+}
+
+/* Edit Profile - Buttons Right Side */
+
+.edit-modal-buttons {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  margin-top: 25px;
+  width: 100%;
+}

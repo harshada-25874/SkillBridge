@@ -1,0 +1,148 @@
+/* ================================
+   COMPANY LOGIN
+================================ */
+
+.company-login-page {
+  min-height: 100vh;
+  background: #f8fafc;
+  padding-top: 72px;
+  box-sizing: border-box;
+}
+
+.company-login-container {
+  min-height: calc(100vh - 72px);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.company-login-left {
+  background: #172033;
+  color: white;
+  padding: 70px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.company-login-left h1 {
+  font-size: 28px;
+  margin: 0;
+}
+
+.company-login-left > div:first-child p {
+  font-size: 25px;
+  line-height: 1.3;
+  font-weight: 700;
+}
+
+.company-login-content {
+  max-width: 500px;
+}
+
+.company-login-content h2 {
+  font-size: 38px;
+  line-height: 1.15;
+}
+
+.company-login-content > p {
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+
+.company-points {
+  margin-top: 30px;
+}
+
+.company-points div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.company-points span {
+  color: #60a5fa;
+  font-weight: bold;
+}
+
+.company-login-right {
+  padding: 50px 10%;
+  background: white;
+}
+
+.company-login-header {
+  margin-top: 80px;
+  margin-bottom: 30px;
+}
+
+.company-login-header h1 {
+  color: #172033;
+  font-size: 35px;
+  margin-bottom: 8px;
+}
+
+.company-login-header p {
+  color: #64748b;
+}
+
+.company-password-box {
+  display: flex;
+  border: 1px solid #dbe2ea;
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+.company-password-box input {
+  flex: 1;
+  border: none;
+  padding: 12px;
+  outline: none;
+}
+
+.company-password-box button {
+  border: none;
+  background: white;
+  color: #2563eb;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0 15px;
+}
+
+.company-login-options {
+  text-align: right;
+  margin: 10px 0 20px;
+}
+
+.company-forgot-btn {
+  border: none;
+  background: none;
+  color: #2563eb;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.company-register-link {
+  text-align: center;
+  margin-top: 25px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.company-register-link a {
+  color: #2563eb;
+  font-weight: 700;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+  .company-login-container {
+    grid-template-columns: 1fr;
+  }
+
+  .company-login-left {
+    display: none;
+  }
+
+}
